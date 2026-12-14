@@ -29,6 +29,10 @@
             <groupId>org.apache.logging.log4j</groupId>
             <artifactId>log4j-api</artifactId>
         </dependency>
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-context</artifactId>
+        </dependency>
         <!-- Needed to run the tester, and kept out of the uber jar by the test scope. -->
         <dependency>
             <groupId>patmal.workshops</groupId>
@@ -84,6 +88,7 @@
                         <configuration>
                             <executable>java</executable>
                             <classpathScope>test</classpathScope>
+                            <longClasspath>true</longClasspath>
                             <arguments>
                                 <argument>-classpath</argument>
                                 <classpath/>
